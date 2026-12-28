@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Tabi Matcha</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Travel kit matcha: satu jar, satu cup, satu sendok kayu. Seduh tenang di setiap perjalanan.">
+<meta name="theme-color" content="#1C402B">
+<link rel="icon" href="aset/ikon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&family=Tinos:ital,wght@0,700;1,400&display=swap">
+<link rel="stylesheet" href="gaya.css">
+</head>
+<body>
+
+<!-- Pemandangan di luar jendela: diam di layar, terlihat lewat setiap jendela -->
+<div id="luar" aria-hidden="true">
+  <div class="langit pagi"></div>
+  <div class="langit sore"></div>
+  <div class="matahari"></div>
+  <div class="lapis" data-laju=".06" style="background-image:url(aset/awan.svg)"></div>
+  <div class="lapis" data-laju=".12" style="background-image:url(aset/gunung.svg)"></div>
+  <div class="lapis" data-laju=".22" style="background-image:url(aset/bukit-jauh.svg)"></div>
+  <div class="lapis kota" data-laju=".22" style="background-image:url(aset/kota.svg)"></div>
+  <div class="lapis" data-laju=".5" style="background-image:url(aset/kebun-teh.svg)"></div>
+  <div class="lapis" data-laju=".95" style="background-image:url(aset/bukit-dekat.svg)"></div>
+</div>
+
+<nav aria-label="Rute halaman">
+  <div class="rute">
+    <a href="#rumah">Rumah</a>
+    <a href="#isi">Isi</a>
+    <a href="#seduh">Seduh</a>
+    <a href="#tiket">Tiket</a>
+    <a href="#sampai">Sampai</a>
+    <svg id="kereta" viewBox="0 0 46 24" aria-hidden="true"><path d="M2 5q0-3 3-3h26q11 1 13 14v3H2z" fill="#1C402B"/><path d="M2 5q0-3 3-3h26q4 .4 7 3z" fill="#A79D8B"/><path d="M2 15h41.500" stroke="#C2873E" stroke-width="1.500"/><g fill="#F6DFA6"><rect x="5" y="7" width="6" height="5.500" rx="1.500"/><rect x="13" y="7" width="6" height="5.500" rx="1.500"/><rect x="21" y="7" width="6" height="5.500" rx="1.500"/></g><path d="M31 7h5q3 2 4 5.500h-9z" fill="#CFE3DC"/><g fill="#3A332D"><circle cx="9" cy="20" r="3"/><circle cx="17" cy="20" r="3"/><circle cx="30" cy="20" r="3"/><circle cx="38" cy="20" r="3"/></g></svg>
+  </div>
+</nav>
+
+<main>
+<section id="rumah" class="jendela">
+  <div class="kaca">
+    <div class="judul">
+      <h1>TABI MATCHA</h1>
+      <p class="miring">Seduh Tenang di Setiap Perjalanan</p>
+      <p class="ajak">Travel kit matcha: satu jar, satu cup, satu sendok kayu.</p>
+    </div>
+    <div id="panggung" role="slider" tabindex="0" aria-label="Putar kotak Tabi Matcha" aria-valuemin="0" aria-valuemax="359" aria-valuenow="30">
+      <div class="bayang"></div>
+      <div id="kotak"></div>
+    </div>
+    <p class="ambang">Geser kotaknya untuk memutar</p>
+  </div>
+  <a class="tombol" href="#isi">Lihat isinya</a>
+</section>
+
+<section id="isi" class="dalam">
+  <h2>Isi kotak</h2>
+  <div class="rak">
+    <figure class="cup"><img src="aset/cup.webp" width="620" height="664" alt="Cup kertas dengan sleeve hijau berlogo Tabi Matcha"></figure>
+    <figure class="jar"><img src="aset/jar.webp" width="480" height="544" alt="Jar kaca matcha dengan label kereta"></figure>
+    <figure class="sendok"><svg viewBox="0 0 28 140" role="img" aria-label="Sendok kayu"><path d="M14 0c8 0 12 8 12 17 0 10-5 16-8.500 20-1 2-1 5-.8 9l2 88q0 6-4.700 6t-4.700-6l2-88c.2-4 .2-7-.8-9C7 33 2 27 2 17 2 8 6 0 14 0z" fill="#D9A766"/><path d="M14 0c8 0 12 8 12 17 0 10-5 16-8.500 20-1 2-1 5-.8 9l2 88q0 6-4.700 6z" fill="#B9803F" opacity=".45"/><ellipse cx="14" cy="18" rx="8" ry="13" fill="#B9803F" opacity=".55"/><path d="M12.500 50l-1 78" stroke="#8A5A2B" stroke-width=".7" opacity=".5"/></svg></figure>
+  </div>
+  <ul class="nama">
+    <li><b>Cup 8 oz</b>lengkap dengan sleeve</li>
+    <li><b>Jar 60 g</b>cukup untuk 4 sajian</li>
+    <li><b>Sendok kayu</b>untuk mengaduk</li>
+  </ul>
+  <p class="ukuran">Semua muat dalam satu kotak bergagang, <b>9 × 9 × 22,7 cm</b>.</p>
+</section>
+
+<section id="seduh" class="gerbong">
+  <h2>Tiga pemberhentian</h2>
+  <div class="papan" role="group" aria-label="Pilih cara penyajian">
+    <button type="button" id="panas" aria-pressed="true">Panas</button>
+    <svg id="jam" viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="39" fill="#8A5A2B"/><circle cx="40" cy="40" r="36" fill="#C2873E"/><circle cx="40" cy="40" r="30" fill="#FFFDF6"/><g stroke="#1C402B" stroke-width="2.500" stroke-linecap="round"><path d="M40 14v5M40 61v5M14 40h5M61 40h5"/><path class="pendek" d="M40 40V27" stroke-width="4"/><path class="panjang" d="M40 40V20" stroke-width="3"/></g><circle cx="40" cy="40" r="3.500" fill="#C2873E"/></svg>
+    <button type="button" id="dingin" aria-pressed="false">Dingin</button>
+  </div>
+  <div class="seduhan">
+    <div class="lihat" data-mode="panas" data-langkah="3">
+      <svg id="cangkir" viewBox="0 0 320 320" role="img" aria-label="Ilustrasi cup matcha pada langkah yang dipilih">
+        <defs>
+          <linearGradient id="badan" x1="0" x2="1"><stop offset="0" stop-color="#E9E4D6"/><stop offset=".35" stop-color="#FFFDF6"/><stop offset="1" stop-color="#D3CCB9"/></linearGradient>
+          <clipPath id="mulut"><ellipse cx="150" cy="142" rx="74" ry="19"/></clipPath>
+        </defs>
+        <circle cx="258" cy="66" r="27" fill="#C2873E" opacity=".85"/>
+        <path d="M0 214q80-50 170-14t150-22v142H0z" fill="#B9CDA0"/>
+        <path d="M0 250q90-34 180-8t140-16v94H0z" fill="#A4C276"/>
+        <path d="M0 284h320v36H0z" fill="#8A5A2B"/><path d="M0 284h320v7H0z" fill="#B9803F"/>
+        <ellipse cx="160" cy="292" rx="72" ry="8" fill="#36261C" opacity=".35"/>
+        <path d="M68 142h164l-24 146q-1 5-7 5H99q-6 0-7-5z" fill="url(#badan)"/>
+        <path d="M75 182h150l-11 68H86z" fill="#1C402B"/><path d="M76 187h148M86 245h129" stroke="#C2873E" stroke-width="2"/>
+        <image href="aset/emblem.webp" x="125" y="191" width="50" height="50"/>
+        <ellipse cx="150" cy="142" rx="84" ry="23" fill="#FFFDF6"/><ellipse cx="150" cy="142" rx="74" ry="19" fill="#D9D2BC"/>
+        <g clip-path="url(#mulut)">
+          <g class="s1"><ellipse cx="150" cy="158" rx="58" ry="20" fill="#649B37"/><ellipse cx="140" cy="152" rx="32" ry="10" fill="#7FB04C"/></g>
+          <g class="s2"><ellipse cx="150" cy="147" rx="74" ry="19" fill="#8FB765"/><ellipse cx="150" cy="147" rx="40" ry="9" fill="#649B37"/><ellipse cx="150" cy="147" rx="18" ry="4" fill="#8FB765"/></g>
+          <g class="s3"><ellipse cx="150" cy="145" rx="74" ry="19" fill="#7FB04C"/><path d="M96 145q28-13 58-4t50-1M110 152q30-9 80 0" stroke="#DDE9BE" stroke-width="5" fill="none" stroke-linecap="round"/></g>
+        </g>
+        <g class="es" stroke="#fff" stroke-width="2" fill="#E4F3F1" fill-opacity=".88"><path d="M103 137l22-7 9 13-23 7z"/><path d="M146 131l24-3 3 15-24 3z"/><path d="M181 138l17 1-5 13-17-2z"/></g>
+        <g class="s1 jatuh"><path d="M176 24l50 22-15 34-50-22z" fill="#E4F3F1" stroke="#1C402B" stroke-width="3"/><path d="M168 42l50 22-7 16-50-22z" fill="#649B37"/><path d="M172 20l58 26-6 12-58-26z" fill="#C2873E" transform="translate(6 -9)"/><g fill="#649B37"><circle cx="162" cy="78" r="4"/><circle cx="152" cy="92" r="3.500"/><circle cx="165" cy="102" r="3"/><circle cx="150" cy="114" r="4"/><circle cx="159" cy="124" r="3"/></g></g>
+        <g class="s2 tuang"><path d="M160 70q-8 26-8 74" stroke="#CFE3DC" stroke-width="8" fill="none" stroke-linecap="round"/>
+          <g class="ketel"><path d="M196 24q34-28 62 8" stroke="#8A5A2B" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M198 72l-42-10q-5 7 1 12l44 26z" fill="#14301F"/><path d="M192 38q42-22 78 6l10 52q-44 28-90 4z" fill="#1C402B"/><path d="M258 38q8 3 12 6l10 52q-12 8-26 10z" fill="#14301F"/><path d="M190 84q46 16 88 0" stroke="#C2873E" stroke-width="3" fill="none"/><circle cx="231" cy="24" r="6" fill="#C2873E"/></g>
+          <g class="kendi"><path d="M268 40q38 8 20 44-6 12-20 10" stroke="#A9CFCB" stroke-width="8" fill="none"/><path d="M178 26l88 6 8 74-78 6-20-50-22-12z" fill="#E4F3F1" stroke="#7FA08A" stroke-width="3"/><path d="M184 66l84-8 5 47-76 6z" fill="#A9CFCB"/></g></g>
+        <g class="s3 aduk"><path d="M196 36q10-5 13 5L176 146l-11-3z" fill="#D9A766"/><path d="M203 34q6 1 6 7L176 146l-5-1z" fill="#B9803F" opacity=".5"/></g>
+        <g class="s3 uap" fill="none" stroke="#FFFDF6" stroke-width="6" stroke-linecap="round"><path d="M112 112q-12-15 0-30t0-30"/><path d="M142 104q-12-15 0-30t0-30"/></g>
+      </svg>
+    </div>
+    <ol class="langkah">
+      <li><button type="button" data-l="1" aria-pressed="false"><b>Tuang matcha</b><span>15 g matcha ke dalam cup 8 oz</span></button></li>
+      <li><button type="button" data-l="2" aria-pressed="false"><b>Seduh</b><span id="air">150 ml air panas ±80°C</span></button></li>
+      <li><button type="button" data-l="3" aria-pressed="true"><b>Aduk dan nikmati</b><span>Pakai sendok kayu sampai berbuih halus</span></button></li>
+    </ol>
+  </div>
+</section>
+
+<section id="kisah" class="jendela">
+  <div class="kaca">
+    <h2>Tabi berarti perjalanan</h2>
+    <p class="miring">Jeda yang tenang bisa hadir di mana saja: di peron, di kaki gunung, atau di sela kota.</p>
+  </div>
+</section>
+
+<section id="tiket" class="dalam">
+  <h2>Pakai lagi jarnya</h2>
+  <p class="antar">Cuci, keringkan, lalu isi ulang untuk perjalanan berikutnya.</p>
+  <div class="karcis">
+    <div class="sobek"><img src="aset/emblem.webp" width="320" height="320" alt=""><span>Tabi Matcha</span></div>
+    <div class="arah">
+      <p><small>Dari</small><strong>Rumah</strong></p>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v17M5 13l7 7 7-7" fill="none" stroke="#C2873E" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <p><label for="tujuan">Ke mana?</label><input id="tujuan" type="text" maxlength="18" placeholder="Tulis tujuanmu" autocomplete="off" enterkeyhint="done"></p>
+    </div>
+    <div class="potongan">Seduh lagi</div>
+  </div>
+</section>
+
+<section id="sampai" class="jendela">
+  <div class="kaca">
+    <div class="plang">
+      <p>Sampai di</p>
+      <h2 id="kotaTujuan">Tujuanmu</h2>
+      <div class="garis"></div>
+      <p class="kaki"><span>‹ Rumah</span><span>Selamat jalan ›</span></p>
+    </div>
+    <p class="miring">Sampai jumpa di perjalanan berikutnya</p>
+  </div>
+  <a class="tombol" href="https://www.instagram.com/tabimatcha.id/" target="_blank" rel="noopener">Instagram @tabimatcha.id</a>
+</section>
+</main>
+
+<footer>
+  <p><b>Konsep kemasan karya mahasiswa, tidak dijual.</b></p>
+  <p>Kelompok 1, Dasar Desain, UBHI 2026</p>
+</footer>
+
+<script src="gerak.js"></script>
+</body>
+</html>
